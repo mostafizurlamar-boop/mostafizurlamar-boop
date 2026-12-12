@@ -1,4 +1,4 @@
-# Md Mostafizur Rahman
+# Md Mostafizur Rahman Lamar
 
 Maintainer of the **[Public Payment Integrity Toolkit](https://github.com/mostafizurlamar-boop/public-payment-integrity-toolkit)**: open-source tools for testing payment-integrity screening methods on public payment, procurement and healthcare-claims data.
 
