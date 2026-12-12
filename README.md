@@ -2,7 +2,7 @@
 
 Maintainer of the **[Public Payment Integrity Toolkit](https://github.com/mostafizurlamar-boop/public-payment-integrity-toolkit)**: open-source tools for testing payment-integrity screening methods on public payment, procurement and healthcare-claims data.
 
-[Google Scholar profile](https://scholar.google.com/citations?user=S8WBz-8AAAAJ&hl=en)
+[Google Scholar](https://scholar.google.com/citations?user=S8WBz-8AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/mdmostafizurrahmanlamar/)
 
 ## Public Payment Integrity Toolkit
 
